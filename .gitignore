@@ -1,0 +1,53 @@
+# ─── Node / Vite / React ───────────────────────────────────────────
+node_modules/
+dist/
+build/
+.cache/
+.vite/
+*.log
+
+# ─── Environment Files ─────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ─── macOS System Files ────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+
+# ─── IDE / Editor Files ────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ─── Misc ──────────────────────────────────────────────────────────
+*.swp
+*.lock
+*.tmp
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ─── Coverage / Testing ────────────────────────────────────────────
+coverage/
+*.lcov
+
+# ─── Local Dev / Tooling ───────────────────────────────────────────
+*.local
+*.env.backup
+.env.test
+.env.development
+.env.production
+
+# ─── Supabase / Ollama / API / Secrets ─────────────────────────────
+supabase/.temp/
+supabase/.env
+ollama/.env
+*secrets.json
+*key.json
